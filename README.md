@@ -55,16 +55,18 @@ Open http://localhost:3000 and create an account.
 
 > **Email limits:** Supabase's built-in email sender allows only a few messages per hour. For regular use, set up your own SMTP under **Authentication > Emails**.
 
-## Put it on your phone
+## Use it on your phone and computer
 
-Installing and offline use require HTTPS, so deploy the app first.
+The app is hosted on **Vercel**, so the same account and data work on every device. Log a set on your phone at the gym and see it on your computer at home.
 
-**Vercel:** import the repository, add the two environment variables, deploy, then add the live address in step 3 above.
+Installing to a home screen and offline use require HTTPS, which Vercel provides automatically.
+
+**Deploying:** import the GitHub repository into Vercel. Vercel redeploys whenever changes are pushed to `main`. Your environment variables are set in the Vercel project under **Settings > Environment Variables**. After the first deploy, add your live Vercel address to the Site URL and redirect URLs in step 3 above.
 
 | Device | How to install |
 | --- | --- |
-| iPhone | Open the site in Safari, then **Share > Add to Home Screen** |
-| Android | Open the site in Chrome, then **menu > Install app** |
+| iPhone | Open the Vercel address in Safari, then **Share > Add to Home Screen** |
+| Android | Open the Vercel address in Chrome, then **menu > Install app** |
 
 > **iPhone sign-in:** sign in to the installed app with your **password**. Email links open in Safari, which doesn't share its sign-in with home-screen apps.
 
